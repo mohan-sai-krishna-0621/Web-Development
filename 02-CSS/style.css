@@ -206,3 +206,24 @@ p {
     transform: rotate(20deg);
     transform: scale(1.2);
 }
+
+.my-button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.my-button:hover {
+    background-color: green;
+}
+
+.my-button:active {
+    background-color: red;
+}
+
+.my-button:focus {
+    outline: 3px solid orange;
+}
