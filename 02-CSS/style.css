@@ -236,3 +236,18 @@ p {
     margin: 20px auto;
     text-align: center;
 }
+
+@media (max-width: 600px) {
+    .responsive-box {
+        width: 90%;
+        background-color: lightgreen;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .responsive-box {
+        font-size: 14px;
+        background-color: lightcoral;
+    }
+}
